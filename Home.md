@@ -1,3 +1,3 @@
 Welcome to the reading-notes wiki!
-- [reading-notes](reading1.md)
--[reading-notes](reading2.md)
+- [reading-notes1](reading1.md)
+- [reading-notes2](reading2.md)
