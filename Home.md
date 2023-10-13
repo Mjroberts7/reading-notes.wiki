@@ -7,3 +7,4 @@ Welcome to MJ's reading-notes wiki!
 - [reading-notes6](https://github.com/Mjroberts7/reading-notes/blob/main/reading6.md)
 - [reading-notes7](https://github.com/Mjroberts7/reading-notes/blob/main/reading7.md)
 - [reading-notes8](https://github.com/Mjroberts7/reading-notes/blob/main/reading8.md)
+- [reading-notes9](https://github.com/Mjroberts7/reading-notes/blob/main/reading9.md)
